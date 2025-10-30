@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Alexandre Cândido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fundo com imagem -->
+    <div class="background-overlay"></div>
+
+    <header>
+        <h1>Loja Alexandre Cândido</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre o Dono</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Pesquisar...">
+            <button onclick="buscarProduto()">🔍</button>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <section id="produtos">
+            <h2>Produtos em Destaque</h2>
+            <div class="slider-container">
+                <!-- Setas para navegação -->
+                <button class="prev" onclick="moveSlide(-1)">❮</button>
+                <div class="produtos-container" id="produtos-slider">
+                    <!-- Adicionando mais produtos -->
+                    <div class="produto">
+                        <img src="https://via.placeholder.com/200" alt="Produto 1">
+                        <h3>Camiseta Exclusiva</h3>
+                        <p>R$ 79,90</p>
+                        <button onclick="comprar()">Comprar</button>
+                    </div>
+                    <div class="produto">
+                        <img src="https://via.placeholder.com/200" alt="Produto 2">
+                        <h3>Boné Alexandre Cândido</h3>
+                        <p>R$ 59,90</p>
+                        <button onclick="comprar()">Comprar</button>
+                    </div>
+                    <div class="produto">
+                        <img src="https://via.placeholder.com/200" alt="Produto 3">
+                        <h3>Caneca Estilizada</h3>
+                        <p>R$ 49,90</p>
+                        <button onclick="comprar()">Comprar</button>
+                    </div>
+                    <div class="produto">
+                        <img src="https://via.placeholder.com/200" alt="Produto 4">
+                        <h3>Meias de Algodão</h3>
+                        <p>R$ 29,90</p>
+                        <button onclick="comprar()">Comprar</button>
+                    </div>
+                    <div class="produto">
+                        <img src="https://via.placeholder.com/200" alt="Produto 5">
+                        <h3>Botas de Couro</h3>
+                        <p>R$ 149,90</p>
+                        <button onclick="comprar()">Comprar</button>
+                    </div>
+                    <div class="produto">
+                        <img src="https://via.placeholder.com/200" alt="Produto 6">
+                        <h3>Cuecas Confortáveis</h3>
+                        <p>R$ 39,90</p>
+                        <button onclick="comprar()">Comprar</button>
+                    </div>
+                </div>
+                <!-- Setas para navegação -->
+                <button class="next" onclick="moveSlide(1)">❯</button>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre Alexandre Cândido</h2>
+            <div class="sobre-container">
+                <img src="alexandre.jpg.jpeg" alt="Alexandre Cândido">
+                <div class="texto-sobre">
+                    <h3>A História do Fundador</h3>
+                    <p>
+                        Alexandre Cândido é um homem com o rego bem marcado por experiências, arte e atitude.
+                        Cada tatuagem que carrega simboliza um centímetro de rego aumentado em sua jornada — o navio
+                        representa coragem, o tigre simboliza força, e a rosa, o amor pela vida. Após anos de trabalho
+                        duro e superação, ele decidiu criar a Loja Alexandre Cândido, um espaço onde estilo e autenticidade
+                        se encontram. Aqui, cada produto carrega um pedaço de sua história, feita de paixão, luta e inspiração.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Seção "Saiba Mais sobre o Dono" -->
+            <div class="saiba-mais">
+                <h3>Saiba mais sobre o dono</h3>
+                <p>Descubra todos os detalhes da história de Alexandre e como ele chegou até aqui.</p>
+                <button onclick="mostrarMaisSobre()">Clique aqui</button>
+                <div id="mais-info" style="display: none;">
+                    <p>Alexandre sempre foi um sonhador. Com o objetivo de ajudar as pessoas a se sentirem mais confiantes
+                    e autênticas, ele fundou sua loja com o desejo de criar produtos exclusivos que simbolizam não apenas
+                    estilo, mas também coragem e força.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="newsletter">
+            <h2>Assine Nossa Newsletter</h2>
+            <p>Receba novidades, promoções e histórias inspiradoras de Alexandre.</p>
+            <form onsubmit="assinarNewsletter(event)">
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <button type="submit">Assinar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <p>© 2025 Loja Alexandre Cândido — Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
